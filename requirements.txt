@@ -1,5 +1,6 @@
 pandas
 numpy
 numpy-financial
-streamlit
+streamlit==1.35.0
+altair<5
 plotly
