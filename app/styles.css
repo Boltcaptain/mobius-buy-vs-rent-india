@@ -1,0 +1,40 @@
+/* Main container styling */
+.reportview-container {
+    background: #f0f2f6;
+}
+
+/* Sidebar styling */
+.sidebar .sidebar-content {
+    background: #ffffff;
+}
+
+/* Metric card styling */
+div[data-testid="metric-container"] {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Header styling */
+h1 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+h2, h3 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* Custom card class for usage in markdown */
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    margin-bottom: 1rem;
+}
